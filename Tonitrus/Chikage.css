@@ -1,0 +1,181 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg-body: #FFFFFF;
+    --texto-geral: aliceblue; /* Nota: texto claro no fundo branco fica difícil de ler! */
+    --bg-verde-principal: #62c926;
+    --bg-verde-painel: #6a994e;
+    --bg-main: #43aa8b;
+    --border-hover: black;
+    --bg-input: aliceblue;
+    --texto-input: #333333;
+    --bg-foto: #6a994e;
+}
+
+.dark {
+    --bg-body: #121212;
+    --texto-geral: #e0e0e0;
+    --bg-verde-principal: #3C6A28; /* Verde mais escuro para o cabeçalho */
+    --bg-verde-painel: #2d4a1e;     /* Verde mais escuro para os painéis */
+    --bg-main: #1a4437;             /* Fundo do grid mais escuro */
+    --border-hover: #ffffff;        /* Borda do hover fica branca */
+    --bg-input: #333333;
+    --texto-input: #ffffff;
+    --bg-foto: #1b4d0c;
+}
+
+body {
+    background-color: var(--bg-body);
+    color: var(--texto-geral);
+    transition: background-color 0.3s, color 0.3s; /* Deixa a mudança suave */
+}
+
+.header {
+    display: flex;
+    background-color: var(--bg-verde-principal);
+    padding: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    justify-content: space-between;
+    transition: background-color 0.3s;
+}
+
+.foto {
+    background-color: var(--bg-foto);
+    display: flex;
+    margin: 10px;
+    justify-content: space-around;
+    margin: 0;
+    padding: 10px;
+}
+
+.minha-imagem {
+    border-radius: 15px;
+    width: 400px;
+    height: 400px;
+}
+.minha-imagem2 {
+    border-radius: 15px;
+}
+
+.categorias {
+    display: flex;
+    background-color: var(--bg-verde-principal);
+    padding: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    justify-content: space-between;
+    transition: background-color 0.3s;
+}
+
+.ctgimg {
+    border-radius: 15px;
+    width: 300px;
+    height: 300px;
+}
+
+.main {
+    display: grid;
+    background-color: var(--bg-main);
+    grid-template-columns: repeat(3,1fr);
+    padding: 20px;
+    transition: background-color 0.3s;
+}
+
+.painel {
+    display: block;
+    background-color: var(--bg-verde-painel);
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    margin: 40px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    max-height: 330px;
+    transition: transform 0.3s ease, background-color 0.3s, border-color 0.3s;
+}
+
+.painel:hover {
+    border: 2px solid var(--border-hover);
+    transform: scale(1.1);
+}
+
+.destacada {
+    font-size: 35px;
+    text-decoration: underline;
+}
+
+a {
+    color: var(--texto-geral);
+    text-decoration: none;
+}
+
+input {
+    display: flex;
+    background-color: var(--bg-input);
+    color: var(--texto-input);
+    width: 580px;
+    height: 33px;
+    border-radius: 15px;
+    padding-left: 20px;
+    border: none; /* Adicionado para tirar a borda padrão do input */
+    transition: background-color 0.3s, color 0.3s;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+#escuro {
+    background-color: var(--bg-verde-principal);
+    color: var(--texto-geral);
+    padding-left: 10px;
+    padding-right: 10px;
+    border: none;
+    transition: 0.5s;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.painel-pla {
+    display: flex;
+    background-color: var(--bg-verde-painel);
+    padding: 10px;
+    border-radius: 15px;
+    margin: 40px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    max-height: 330px;
+    width: 800px;
+    transition: transform 0.3s ease, background-color 0.3s, border-color 0.3s;
+}
+
+.painel-pla:hover {
+    display: flex;
+    border: 2px solid var(--border-hover);
+    transform: scale(1.1);
+}
+
+.desc {
+    margin-top: 40px;
+    margin-left: 15px;
+}
+
+.especificacoes {
+    margin-top: 100px;
+    text-decoration: underline;
+    font-size: 20px;
+}
+
+#risco_lvl1 {
+    color: #62c926;
+    font-size: 20px;
+}
+
+.resultados {
+    background-color: var(--bg-main);
+    height: 10000px;
+}
